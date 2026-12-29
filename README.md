@@ -1,9 +1,5 @@
 # Tie - Font Conversion of The Finnish Traffic Sign Typeface
 
-*...Based on the original images still used for traffic sign designs!*
-*...Codenamed: Tie!*
-*...Name is actually not known*
-
 ## Summary
 
 Font conversion of the typeface used in Finnish traffic signs, based on the original images. Project codename: *Tie* (Finnish for "road").
@@ -16,7 +12,7 @@ Font conversion of the typeface used in Finnish traffic signs, based on the orig
 
 ### More Information
 
-[Read more on Wikipedia](https://en.wikipedia.org/wiki/Road_signs_in_Finland) and on the [Finnish Transport Infrastructure Agency website](https://vayla.fi/avoindata/tieverkko/liikennemerkkien-kirjasintyyppi).
+[Read more on Wikipedia](https://en.wikipedia.org/wiki/Road_signs_in_Finland) and on the [Finnish Transport Infrastructure Agency website](https://vayla.fi/vaylista/aineistot/avoindata/tieverkko/liikennemerkkien-kirjasintyyppi).
 
 ![Example of STOP Sign with standard spacing](./examples/stop.png "Example of STOP Sign with standard spacing")
 
@@ -24,7 +20,7 @@ Font conversion of the typeface used in Finnish traffic signs, based on the orig
 
 The Finnish traffic sign typeface contains a lot of errors and problems. I ended up asking about the typeface used for upcoming renewed signs from Finnish Transport Agency (currently Finnish Transport Infrastructure Agency), and the conversation in Twitter lead to a CC0 release of the original typeface drawn in 1960's.
 
-*Tie*  is a typeface conversion of the original Finnish traffic sign typeface that is available at [Finnish Transport Infrastructure Agency page](https://vayla.fi/avoindata/tieverkko/liikennemerkkien-kirjasintyyppi).
+*Tie*  is a typeface conversion of the original Finnish traffic sign typeface that is available at [Finnish Transport Infrastructure Agency page](https://vayla.fi/vaylista/aineistot/avoindata/tieverkko/liikennemerkkien-kirjasintyyppi).
 
 ## Usage / Installation
 
